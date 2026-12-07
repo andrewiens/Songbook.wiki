@@ -1,5 +1,6 @@
 - [Startseite](https://github.com/andrewiens/Songbook/wiki)
 - [Liedbibliothek und Editor](https://github.com/andrewiens/Songbook/wiki/Liedbibliothek-und-Editor)
+- [ChordPro-Befehle](https://github.com/andrewiens/Songbook/wiki/ChordPro-Befehle)
 - [Setlisten](https://github.com/andrewiens/Songbook/wiki/Setlisten)
 - [Auftrittsmodus](https://github.com/andrewiens/Songbook/wiki/Auftrittsmodus)
 - [Transposition](https://github.com/andrewiens/Songbook/wiki/Transposition)

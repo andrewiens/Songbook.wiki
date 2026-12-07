@@ -8,4 +8,6 @@ Songbook verwaltet ChordPro-Lieder und Setlisten in einem gemeinsamen Nextcloud-
 
 [Setlisten ohne Anmeldung teilen](https://github.com/andrewiens/Songbook/wiki/Setlisten-teilen) · [Akkorde transponieren](https://github.com/andrewiens/Songbook/wiki/Transposition) · [Installation und Administration](https://github.com/andrewiens/Songbook/wiki/Administration)
 
+[Übersicht der unterstützten ChordPro-Befehle](https://github.com/andrewiens/Songbook/wiki/ChordPro-Befehle)
+
 [Quellcode und Lizenz](https://github.com/andrewiens/Songbook#readme) · [Fehler melden](https://github.com/andrewiens/Songbook/issues)

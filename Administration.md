@@ -1,4 +1,4 @@
-Songbook 0.5.5-rc.1 ist für Nextcloud 35 und PHP 8.3–8.5 vorgesehen. Aktuelle Versionsgrenzen stehen in den [App-Metadaten](https://github.com/andrewiens/Songbook/blob/main/appinfo/info.xml).
+Songbook ist für Nextcloud 35 und PHP 8.3–8.5 vorgesehen. Aktuelle Versionsgrenzen stehen in den [App-Metadaten](https://github.com/andrewiens/Songbook/blob/main/appinfo/info.xml).
 
 ## Installation und Aktualisierung
 
